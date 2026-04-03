@@ -1,0 +1,10 @@
+{
+  "keys": {
+    "F13": { "action": "hotkey", "value": "Ctrl+C", "label": "Copy" },
+    "F14": { "action": "hotkey", "value": "Ctrl+V", "label": "Paste" },
+    "F15": { "action": "hotkey", "value": "Ctrl+Z", "label": "Undo" },
+    "F16": { "action": "hotkey", "value": "Ctrl+Shift+Z", "label": "Redo" },
+    "F17": { "action": "run", "value": "notepad.exe", "label": "Notepad" },
+    "F18": { "action": "text", "value": "Hello, World!", "label": "Type greeting" }
+  }
+}
